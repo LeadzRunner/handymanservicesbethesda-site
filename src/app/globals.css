@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+/* "Slate & Brass" palette (chosen 2026-11-30 with Gemini/ChatGPT input).
+   Layout system modeled on Kobi's Handyman of America site (design only).
+   Slate = structure. Brass = calls to action with DARK text (6.1:1).
+   brand-500 is the link color (7.1:1 on white). Pairs checked for WCAG AA. */
+@theme {
+  --color-brand-50: #f2f6f8;
+  --color-brand-100: #e3ebf0;
+  --color-brand-200: #c7d6e0;
+  --color-brand-300: #9fb8c8;
+  --color-brand-400: #6f93ab;
+  --color-brand-500: #2f5d78;
+  --color-brand-600: #284f66;
+  --color-brand-700: #234558;
+  --color-brand-800: #1b3949;
+  --color-brand-900: #16303f;
+  --color-brand-950: #0c1c26;
+
+  --color-accent-50: #fbf6ea;
+  --color-accent-100: #f6eacb;
+  --color-accent-200: #eed596;
+  --color-accent-300: #e9c77b;
+  --color-accent-400: #e2b65a;
+  --color-accent-600: #d9a441;
+  --color-accent-700: #c48f2c;
+  --color-accent-800: #8a6418; /* brass text on white, 5.0:1 */
+  --color-gold-300: #e9c77b;
+
+  --color-ink: #1f2a33;
+  --color-muted: #55626d;
+  --color-surface: #f4f6f7;
+  --color-ink-50: #f8f8f7;
+  --color-ink-100: #f0efed;
+  --color-ink-200: #e3e1de;
+  --color-ink-600: #55626d;
+
+  --shadow-card: 0 1px 2px rgba(22, 48, 63, 0.04), 0 8px 24px -12px rgba(22, 48, 63, 0.18);
+  --shadow-lift: 0 4px 8px rgba(22, 48, 63, 0.06), 0 20px 40px -16px rgba(22, 48, 63, 0.28);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem; /* clears the sticky header on anchor jumps */
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    color: var(--color-ink);
+    background: #ffffff;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-brand-700);
+    color: #fff;
+  }
+}
+
+/* Visible keyboard focus on light and dark backgrounds */
+:focus-visible {
+  outline: 3px solid var(--color-brand-500);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--color-accent-600);
+}
+
+@layer components {
+  .section {
+    padding-block: 3.5rem;
+  }
+  @media (min-width: 768px) {
+    .section {
+      padding-block: 5rem;
+    }
+  }
+  .section-tight {
+    padding-block: 2.5rem;
+  }
+  @media (min-width: 768px) {
+    .section-tight {
+      padding-block: 3.5rem;
+    }
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full bg-brand-50 px-3.5 py-1.5 text-xs font-semibold tracking-wider text-brand-700 uppercase ring-1 ring-brand-100 ring-inset;
+  }
+  .eyebrow-invert {
+    @apply inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-semibold tracking-wider text-white uppercase ring-1 ring-white/20 ring-inset;
+  }
+  .bg-brand-gradient {
+    background-image: linear-gradient(135deg, var(--color-brand-800) 0%, var(--color-brand-950) 100%);
+  }
+  /* Long-form copy (town pages, blog posts) */
+  .prose-brand {
+    @apply text-[15.5px] leading-7 text-ink md:text-base md:leading-[1.85];
+  }
+  .prose-brand h2 {
+    @apply mt-10 text-2xl font-bold text-brand-900 md:text-3xl;
+  }
+  .prose-brand h3 {
+    @apply mt-8 text-xl font-bold text-brand-900;
+  }
+  .prose-brand p + p,
+  .prose-brand h2 + p,
+  .prose-brand h3 + p {
+    @apply mt-4;
+  }
+  .prose-brand ul {
+    @apply mt-4 list-disc space-y-2 pl-5;
+  }
+  .prose-brand ol {
+    @apply mt-4 list-decimal space-y-2 pl-5;
+  }
+  .prose-brand a {
+    @apply font-medium text-brand-500 underline decoration-brand-300 underline-offset-4 hover:text-brand-800;
+  }
+  .prose-brand strong {
+    @apply font-semibold text-brand-900;
+  }
+}
+
+/* Scroll-reveal: hidden state only when JS ran (html.js), so crawlers and
+   no-JS visitors always see everything. Reduced motion disables it. */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+.js .reveal.reveal-in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
