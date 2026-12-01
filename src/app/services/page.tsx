@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { webPage } from "@/data/schema";
+import { JsonLd } from "@/components/JsonLd";
 import { SERVICES } from "@/data/services";
 import { SERVICE_COPY } from "@/data/content";
 import { JOB_PHOTOS } from "@/data/jobPhotos";
@@ -38,6 +40,7 @@ export default function ServicesPage() {
       </section>
 
       <CtaBand />
+      <JsonLd data={webPage({ type: "CollectionPage", path: "/services/", name: "Home Remodeling & Repair Services" })} />
     </>
   );
 }

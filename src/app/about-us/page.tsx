@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { webPage } from "@/data/schema";
+import { JsonLd } from "@/components/JsonLd";
 import Image from "next/image";
 import Link from "next/link";
 import { OFFICE_PHOTOS } from "@/data/photos";
@@ -83,6 +85,7 @@ export default function AboutPage() {
         </section>
       </div>
       <CtaBand />
+      <JsonLd data={webPage({ type: "AboutPage", path: "/about-us/", name: "About Handyman Services Bethesda" })} />
     </>
   );
 }

@@ -9,6 +9,8 @@ import { SITE } from "@/data/site";
 import { CtaBand, PageHero, PhoneButton, ProjectCard, SERVICE_ICONS } from "@/components/ui";
 import { TownSectionBlock } from "@/components/TownSections";
 import { Reveal } from "@/components/Reveal";
+import { JsonLd } from "@/components/JsonLd";
+import { businessRef, webPage } from "@/data/schema";
 import { relatedPosts } from "@/data/posts";
 import { RelatedPosts } from "@/components/RelatedPosts";
 
@@ -180,6 +182,18 @@ export default async function TownPage({ params }: PageProps<"/service-areas/[to
       </div>
 
       <CtaBand title={`Have a project in ${town.name}?`} />
+
+      <JsonLd
+        data={webPage({
+          path: `/service-areas/${slug}/`,
+          name: town.title,
+          description: town.description,
+          extra: {
+            about: [businessRef, { "@type": "City", name: `${town.name}, MD` }],
+            primaryImageOfPage: photos[0] ? `${SITE.url}${photos[0].src}` : undefined,
+          },
+        })}
+      />
     </>
   );
 }

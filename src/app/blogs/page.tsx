@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { webPage } from "@/data/schema";
+import { JsonLd } from "@/components/JsonLd";
 import Image from "next/image";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
@@ -73,6 +75,7 @@ export default function BlogIndex() {
         </ul>
       </section>
       <CtaBand />
+      <JsonLd data={webPage({ type: "Blog", path: "/blogs/", name: "Home Improvement Blog" })} />
     </>
   );
 }

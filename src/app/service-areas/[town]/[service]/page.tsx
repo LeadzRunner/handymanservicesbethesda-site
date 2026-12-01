@@ -10,6 +10,7 @@ import { HOW_IT_WORKS } from "@/data/content";
 import { SITE } from "@/data/site";
 import { CheckList, CtaBand, PageHero, PhoneButton, ProjectCard, SERVICE_ICONS } from "@/components/ui";
 import { JsonLd } from "@/components/JsonLd";
+import { businessRef } from "@/data/schema";
 import { relatedPosts } from "@/data/posts";
 import { RelatedPosts } from "@/components/RelatedPosts";
 
@@ -233,7 +234,7 @@ export default async function TownServicePage({ params }: PageProps<"/service-ar
           description: page.description,
           url: `${SITE.url}/service-areas/${town.slug}/${service.slug}/`,
           areaServed: { "@type": "City", name: `${town.name}, MD` },
-          provider: { "@type": "HomeAndConstructionBusiness", name: SITE.name, telephone: SITE.phone.display, url: SITE.url },
+          provider: businessRef,
         }}
       />
     </>

@@ -5,6 +5,8 @@ import { SITE, SITE_LIVE } from "@/data/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { StickyCallBar } from "@/components/StickyCallBar";
+import { JsonLd } from "@/components/JsonLd";
+import { siteGraph } from "@/data/schema";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const montserrat = Montserrat({ subsets: ["latin"], variable: "--font-montserrat", display: "swap", weight: ["600", "700", "800"] });
@@ -40,6 +42,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </main>
         <Footer />
         <StickyCallBar />
+        <JsonLd data={siteGraph()} />
       </body>
     </html>
   );

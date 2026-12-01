@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { webPage } from "@/data/schema";
+import { JsonLd } from "@/components/JsonLd";
 import { ChevronRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -126,6 +128,7 @@ export default function ServiceAreasPage() {
         </section>
       </div>
       <CtaBand />
+      <JsonLd data={webPage({ type: "CollectionPage", path: "/service-areas/", name: "Service Areas: Bethesda & Montgomery County, MD" })} />
     </>
   );
 }

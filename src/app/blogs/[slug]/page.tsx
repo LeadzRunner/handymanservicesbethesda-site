@@ -10,6 +10,7 @@ import { getTown } from "@/data/towns";
 import { SITE } from "@/data/site";
 import { CtaBand, PageHero, PhoneButton } from "@/components/ui";
 import { JsonLd } from "@/components/JsonLd";
+import { businessRef } from "@/data/schema";
 
 export function generateStaticParams() {
   return POSTS.map((p) => ({ slug: p.slug }));
@@ -211,8 +212,9 @@ export default async function PostPage({ params }: PageProps<"/blogs/[slug]">) {
           description: post.description,
           datePublished: post.datePublished,
           dateModified: post.dateModified ?? post.datePublished,
-          author: { "@type": "Organization", name: SITE.name, url: SITE.url },
-          publisher: { "@type": "Organization", name: SITE.name, logo: { "@type": "ImageObject", url: `${SITE.url}/brand/logo.svg` } },
+          author: businessRef,
+          publisher: businessRef,
+          isPartOf: { "@id": `${SITE.url}/#website` },
           mainEntityOfPage: `${SITE.url}/blogs/${post.slug}/`,
           image: ph ? `${SITE.url}${ph.src}` : undefined,
         }}

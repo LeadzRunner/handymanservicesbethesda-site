@@ -13,6 +13,7 @@ import { RelatedPosts } from "@/components/RelatedPosts";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
 import { JsonLd } from "@/components/JsonLd";
+import { businessRef } from "@/data/schema";
 import { BadgeCheck } from "lucide-react";
 import { CtaBand, PhoneButton, SERVICE_ICONS } from "@/components/ui";
 
@@ -233,7 +234,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
           serviceType: service.name,
           description: copy.description,
           url: `${SITE.url}/services/${service.slug}/`,
-          provider: { "@type": "HomeAndConstructionBusiness", name: SITE.name, telephone: SITE.phone.display, url: SITE.url },
+          provider: businessRef,
           areaServed: AREAS.map((a) => ({ "@type": "City", name: `${a.name}, MD` })),
         }}
       />

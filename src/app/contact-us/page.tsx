@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { webPage } from "@/data/schema";
+import { JsonLd } from "@/components/JsonLd";
 import Link from "next/link";
 import { SITE } from "@/data/site";
 import { AREAS } from "@/data/areas";
@@ -54,6 +56,15 @@ export default function ContactPage() {
               <br />
               {SITE.address.locality}, {SITE.address.region} {SITE.address.postalCode}
             </address>
+            <h2 className="mt-5 text-lg font-semibold text-brand-900">Hours</h2>
+            <dl className="mt-2 space-y-1">
+              {SITE.hours.map((h) => (
+                <div key={h.label} className="flex justify-between gap-4">
+                  <dt>{h.label}</dt>
+                  <dd className="font-medium">{h.display}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </div>
 
@@ -76,6 +87,7 @@ export default function ContactPage() {
         </section>
       </div>
       <CtaBand />
+      <JsonLd data={webPage({ type: "ContactPage", path: "/contact-us/", name: "Contact Handyman Services Bethesda" })} />
     </>
   );
 }

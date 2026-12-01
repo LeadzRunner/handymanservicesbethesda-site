@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { webPage } from "@/data/schema";
+import { JsonLd } from "@/components/JsonLd";
 import Image from "next/image";
 import Link from "next/link";
 import { SERVICES } from "@/data/services";
@@ -78,6 +80,7 @@ export default function GalleryPage() {
         ))}
       </div>
       <CtaBand />
+      <JsonLd data={webPage({ type: "CollectionPage", path: "/gallery/", name: "Our Work: Project Photos" })} />
     </>
   );
 }

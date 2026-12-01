@@ -8,6 +8,7 @@ import { SERVICE_COPY, HOW_IT_WORKS } from "@/data/content";
 import { AREAS } from "@/data/areas";
 import { JOB_PHOTOS } from "@/data/jobPhotos";
 import { JsonLd } from "@/components/JsonLd";
+import { webPage } from "@/data/schema";
 import { Reveal } from "@/components/Reveal";
 import {
   CheckList,
@@ -260,26 +261,7 @@ export default function HomePage() {
 
       <CtaBand />
 
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "HomeAndConstructionBusiness",
-          name: SITE.name,
-          url: SITE.url,
-          telephone: SITE.phone.display,
-          email: SITE.email,
-          logo: `${SITE.url}/brand/logo.svg`,
-          address: {
-            "@type": "PostalAddress",
-            streetAddress: SITE.address.street,
-            addressLocality: SITE.address.locality,
-            addressRegion: SITE.address.region,
-            postalCode: SITE.address.postalCode,
-            addressCountry: SITE.address.country,
-          },
-          areaServed: AREAS.map((a) => ({ "@type": "City", name: `${a.name}, MD` })),
-        }}
-      />
+      <JsonLd data={webPage({ path: "/", name: "Handyman & Home Remodeling in Bethesda, MD" })} />
     </>
   );
 }
