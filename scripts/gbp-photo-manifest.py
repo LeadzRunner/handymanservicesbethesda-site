@@ -12,7 +12,7 @@ SRC = os.path.join(ROOT, "source-material", "gbp-photos")
 OUT = os.path.join(ROOT, "public", "photos", "jobs")
 
 # n: (file-name, alt text, service, status, crop)
-# status: use | privacy (house number visible: customer address) | stock (not his work) | text (keyword text can't be cropped) | other (not a listed service)
+# status: use | not-our-service (client does not do water-damage drying) | privacy (house number visible: customer address) | stock (not his work) | text (keyword text can't be cropped) | other (not a listed service)
 P = {
  2: ("pool-deck-power-washed-and-stained", "Wood pool deck and railing after power washing and staining", "deck", "use", ("band", .13, .86)),
  3: ("basement-remodel-framing-new-walls", "Basement remodel with new wood stud walls framed", "drywall", "text", None),
@@ -56,7 +56,7 @@ P = {
  41: ("wall-mounted-monitor-installation", "Wall-mounted monitor and keyboard arm installed in a hallway", "other", "use", None),
  42: ("stained-privacy-fence-with-text", "Stained privacy fence, with keyword text", "fence", "text", None),
  43: ("block-wall-demolition", "Concrete block wall partly demolished beside a door", "other", "use", None),
- 44: ("water-damage-drying-equipment", "Room with drying fans set up after water damage", "drywall", "use", None),
+ 44: ("water-damage-drying-equipment", "Room with drying fans set up after water damage", "drywall", "not-our-service", None),
  45: ("metal-shed-assembled-on-base", "Black metal storage shed assembled on a wood base", "other", "use", None),
  46: ("stock-wall-panels", "Stock photo, not a client job", "other", "stock", None),
  47: ("retail-hallway-painted-gray", "Retail back hallway with fresh gray walls and pendant light", "painting", "use", None),
@@ -102,7 +102,7 @@ P = {
  87: ("lattice-fence-posts-installation", "New lattice-top fence sections and posts being installed", "fence", "use", ("top", .2)),
  88: ("composite-deck-stairs-white-railings", "Composite deck stairs with white railings", "deck", "use", None),
  89: ("fence-posts-set-new-installation", "New fence posts set in a backyard", "fence", "use", None),
- 90: ("closet-drying-fan-water-damage", "Closet with a drying fan after water damage", "drywall", "use", None),
+ 90: ("closet-drying-fan-water-damage", "Closet with a drying fan after water damage", "drywall", "not-our-service", None),
  91: ("lattice-top-wood-fence-finished", "Finished lattice-top wood privacy fence", "fence", "use", ("top", .2)),
  92: ("leaning-wood-fence-with-text", "Leaning wood fence before repair, with keyword text", "fence", "text", None),
  93: ("tree-on-chain-link-fence", "Tree branch fallen on a chain-link fence", "fence", "use", None),

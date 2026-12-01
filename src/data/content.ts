@@ -34,7 +34,7 @@ export const SERVICE_COPY: Record<string, ServiceCopy> = {
     localHeading: "Kitchens in older and newer Montgomery County homes",
     local: [
       "In Wheaton and Potomac most homes were built between 1950 and 1979, and in Bethesda, Silver Spring and Rockville that era is the largest share, so many kitchens have original layouts and patched walls behind the cabinets. We open up, repair and finish those walls as part of the job.",
-      "In Germantown, Olney and North Potomac, most homes went up in the 1980s and 90s. Those builder-grade kitchens are now 30 to 40 years old: cabinets, counters and floors are usually the first things owners replace.",
+      "In Germantown, Olney and North Potomac, most homes went up in the 1980s and 90s. Those original kitchens are now roughly 27 to 46 years old, and cabinets, counters and floors are common places to start.",
     ],
     cardSummary: "Cabinets, countertops, backsplash, flooring and paint.",
   },
@@ -56,7 +56,7 @@ export const SERVICE_COPY: Record<string, ServiceCopy> = {
     localHeading: "Bathrooms in Montgomery County homes",
     local: [
       "Many homes in Bethesda, Silver Spring and Wheaton are 50 to 70 years old, and their bathrooms often still have original tile or tile that was covered over years ago. We take it back to a solid base before new tile goes in.",
-      "In the 1980s and 90s townhouses common in Germantown and Gaithersburg, hall baths are compact. Choosing the right vanity size and tile layout makes the most of a small room.",
+      "Townhouses make up 41% of Germantown homes and 29% of Gaithersburg homes. In a smaller hall bath, the right vanity size and tile layout make the most of the space.",
     ],
     cardSummary: "Tile, tub and shower surrounds, vanities and finishes.",
   },
@@ -77,10 +77,10 @@ export const SERVICE_COPY: Record<string, ServiceCopy> = {
     ],
     localHeading: "Painting in the Montgomery County climate",
     local: [
-      "Montgomery County rates its weathering conditions as \"severe\": freeze-thaw cycles every winter and humid summers. On exterior jobs we scrape, sand and prime bare wood so the new paint holds.",
+      "Montgomery County rates its weathering conditions as \"severe\", with freeze-thaw cycles every winter. On exterior jobs we scrape, sand and prime bare wood so the new paint holds.",
       "Inside older homes, ceilings and plaster walls often have hairline cracks and old water stains. We fix and seal those before the finish coats so they don't show through.",
     ],
-    cardSummary: "Interior and exterior painting, with the prep done right.",
+    cardSummary: "Interior and exterior painting, with patching and prep first.",
   },
   "framing-drywall-repair-and-installation": {
     title: "Drywall Repair & Installation in Montgomery County, MD",
@@ -144,7 +144,7 @@ export const SERVICE_COPY: Record<string, ServiceCopy> = {
     localHeading: "Fences, frost and permits in Montgomery County",
     local: [
       "Winters here freeze and thaw over and over, which pushes shallow fence posts out of the ground. Setting posts deep enough is what keeps a fence straight.",
-      "Montgomery County requires a permit for most new fences; replacing a fence with the same type, in the same place, at the same height is exempt. If you live in an HOA community, check its approval rules before work starts.",
+      "Montgomery County requires a permit for any new fence; replacing a fence with the same type, in the same place, at the same height is exempt. If you live in an HOA community, check its approval rules before work starts.",
     ],
     cardSummary: "New fences, posts, boards and gates.",
   },
@@ -166,7 +166,7 @@ export const SERVICE_COPY: Record<string, ServiceCopy> = {
     localHeading: "Decks in the Montgomery County climate",
     local: [
       "The county rates termite risk as moderate to heavy and weathering as severe, so wood decks here need regular sealing, and older decks need their framing checked, not just the boards.",
-      "Many 1980s and 90s homes in Germantown, Olney and North Potomac still have their original builder decks, now 30 years old or more.",
+      "Most homes in Germantown, Olney and North Potomac were built in the 1980s and 1990s, so decks built with them are now roughly 27 to 46 years old.",
       "Montgomery County requires a building permit for decks, with footings at least 30 inches deep (the county frost line).",
     ],
     cardSummary: "Boards, railings, stairs, rebuilds and new decks.",

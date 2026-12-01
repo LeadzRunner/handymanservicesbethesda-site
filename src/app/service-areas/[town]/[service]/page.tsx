@@ -23,7 +23,8 @@ export async function generateMetadata({ params }: PageProps<"/service-areas/[to
   const page = getTownService(town, service);
   if (!page) return {};
   const all = JOB_PHOTOS[service] ?? [];
-  const photo = all.length ? all[(town.length + 1) % all.length] : undefined;
+  const position = TOWN_SERVICES.filter((t) => t.service === service).findIndex((t) => t.town === town);
+  const photo = all.length ? all[Math.max(position, 0) % all.length] : undefined;
   return {
     title: { absolute: page.title },
     description: page.description,
@@ -46,7 +47,8 @@ export default async function TownServicePage({ params }: PageProps<"/service-ar
 
   const photos = JOB_PHOTOS[serviceSlug] ?? [];
   // Offset the photo choice by town so sibling pages don't all show the same images.
-  const offset = (town.slug.length + 1) % Math.max(photos.length, 1);
+  const position = TOWN_SERVICES.filter((t) => t.service === serviceSlug).findIndex((t) => t.town === townSlug);
+  const offset = Math.max(position, 0) % Math.max(photos.length, 1);
   const shown = [...photos.slice(offset), ...photos.slice(0, offset)].slice(0, 3);
   const Icon = SERVICE_ICONS[serviceSlug] ?? BadgeCheck;
   const otherHere = town.services.filter((s) => s !== serviceSlug).map((s) => getService(s)).filter((s) => s !== undefined);
@@ -149,10 +151,10 @@ export default async function TownServicePage({ params }: PageProps<"/service-ar
                 </div>
               ))}
             </div>
-            <p className="mt-4 text-muted">Every option is quoted before we start, after we see the job.</p>
+            <p className="mt-4 text-muted">Every option is quoted before we start.</p>
           </section>
 
-          <RelatedPosts posts={relatedPosts({ service: serviceSlug, town: townSlug })} />
+          <RelatedPosts posts={relatedPosts({ service: serviceSlug })} />
 
           <section aria-labelledby="process" className="rounded-2xl bg-brand-gradient p-6 md:p-8">
             <h2 id="process" className="text-2xl font-bold text-white">

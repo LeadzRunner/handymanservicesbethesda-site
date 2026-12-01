@@ -193,7 +193,7 @@ export const TOWNS: Town[] = [
       },
       {
         kind: "list",
-        heading: "What a 30-year-old house usually needs",
+        heading: "What a 30-year-old house might need",
         items: [
           "Original builder decks: loose railings, soft boards and worn stairs",
           "First-generation bathrooms ready for new tile, vanities and shower doors",
@@ -248,7 +248,7 @@ export const TOWNS: Town[] = [
         kind: "list",
         heading: "Rockville homes, by era",
         items: [
-          "Twinbrook: post-war homes from the late 1940s and 1950s, often with original floors under carpet",
+          "Twinbrook: post-war homes from the late 1940s and 1950s, some with original floors under carpet",
           "New Mark Commons: a 1960s-70s planned modernist community",
           "King Farm and Fallsgrove: newer planned communities with HOA design rules",
         ],
@@ -310,11 +310,11 @@ export const TOWNS: Town[] = [
     name: "Wheaton",
     title: "Floors, Bathrooms & Repairs in Wheaton, MD",
     description:
-      "Flooring, bathroom and home repair work for Wheaton's 1950s Cape Cods, ranches and split-levels. Montgomery County permits. Call for a quote.",
+      "Flooring, bathroom and home repair work for Wheaton's post-war homes, where the median house dates from 1960. Call for a quote.",
     eyebrow: "Median home built in 1960",
     h1: "Updating Wheaton's 1950s homes",
     intro:
-      "Wheaton's median home was built in 1960, and more than half of its houses date from 1950 to 1979. Post-war Cape Cods, ranches and split-levels are common here, so many projects are about updating a smaller house from that era.",
+      "Wheaton's median home was built in 1960, and more than half of its houses date from 1950 to 1979. Post-war houses here include Cape Cods, ranches and split-levels, so many projects are about updating a smaller house from that era.",
     stats: [
       { value: "1960", label: "Median year homes were built" },
       { value: "55%", label: "Built 1950-1979" },
@@ -362,7 +362,7 @@ export const TOWNS: Town[] = [
     eyebrow: "Three approval paths",
     h1: "Gaithersburg home projects: which rules apply to you?",
     intro:
-      "A Gaithersburg mailing address can mean three different approval paths. Inside city limits, the City of Gaithersburg issues permits. Montgomery Village shares the mailing name but is unincorporated, so county rules apply there along with the Village's own architectural review. And planned communities like Kentlands add their own design rules.",
+      "A Gaithersburg mailing address can mean three different approval paths. Inside city limits, the City of Gaithersburg issues permits. Montgomery Village shares the mailing name but is an unincorporated community, so county rules apply there along with the Village's own architectural review. And planned communities like Kentlands add their own design rules.",
     stats: [
       { value: "1989", label: "Median year homes were built" },
       { value: "29%", label: "Townhouses" },
@@ -405,7 +405,7 @@ export const TOWNS: Town[] = [
     eyebrow: "Townhouse country",
     h1: "Germantown homes: decks, floors and townhouse projects",
     intro:
-      "Germantown grew fast in the 1980s and 1990s, planned as a town center surrounded by villages. Today about four in ten homes are townhouses, more than in any other town we serve. Townhouse projects come with their own limits: shared walls, small yards and HOA rules.",
+      "Germantown grew fast in the 1980s and 1990s; its master plan laid it out as a town center surrounded by villages. Today about four in ten homes are townhouses, more than in any other town we serve. Townhouse projects come with their own limits: shared walls, small yards and HOA rules.",
     stats: [
       { value: "41%", label: "Townhouses" },
       { value: "60%", label: "Built 1980-1999" },
@@ -419,7 +419,7 @@ export const TOWNS: Town[] = [
         steps: [
           { title: "HOA approval", body: "Many of Germantown's villages have community associations. If yours does, get its sign-off on the design and materials first." },
           { title: "County permit", body: "Montgomery County requires a permit for every deck. Simple single-level decks with no roof or hot tub can use the county's standard deck details." },
-          { title: "Footings and inspection", body: "Footings go at least 30 inches deep, the county's frost line." },
+          { title: "Footings", body: "Footings go at least 30 inches deep, the county's frost line." },
         ],
         sources: [DPS_DECKS],
       },
@@ -428,7 +428,7 @@ export const TOWNS: Town[] = [
         heading: "Floors in a 1990s townhouse",
         items: [
           "Original carpet on stairs and bedrooms, ready for vinyl plank or wood treads",
-          "Basement levels where moisture makes vinyl plank the safer choice",
+          "Basement levels, where solid hardwood isn't recommended and vinyl plank or engineered wood are options",
           "Kitchen and entry tile from the original build",
         ],
       },
@@ -455,7 +455,7 @@ export const TOWNS: Town[] = [
     sections: [
       {
         kind: "list",
-        heading: "Signs a 30-year-old deck needs more than stain",
+        heading: "Signs an older deck needs more than stain",
         items: [
           "Boards that feel soft or flex underfoot",
           "Railings or posts that move when you push them",

@@ -26,7 +26,7 @@ const NOTES: Record<string, string> = {
   "north-potomac": "Most homes went up in the 1980s and 1990s, so many kitchens, baths and decks are original.",
   rockville: "The City of Rockville runs its own permit office for decks and fences inside city limits.",
   "silver-spring": "About a quarter of homes were built before 1950, the highest share of the towns we serve.",
-  wheaton: "Half of the homes here date from 1950 to 1979, most of them single-family houses.",
+  wheaton: "More than half of the homes here (55%) date from 1950 to 1979, and 60% are single-family detached.",
   gaithersburg: "The City of Gaithersburg issues its own permits, and planned communities like Kentlands have their own design rules.",
   germantown: "About four in ten homes are townhouses, most built in the 1980s and 1990s.",
   olney: "Mostly owner-occupied single-family homes and townhouses from the 1980s and 1990s.",
@@ -41,7 +41,7 @@ export default function ServiceAreasPage() {
         eyebrow="Montgomery County & College Park"
         title="Areas we serve in Montgomery County"
         description={<>Our office is on Rockledge Drive in Bethesda, and we work across Montgomery County and in College Park.
-          Homes here range from 1950s colonials with plaster walls to 1990s townhouse communities, and each needs
+          Homes here range from pre-1950 houses with plaster walls to 1990s townhouse communities, and each needs
           something different.</>}
         photo={OFFICE_PHOTOS.building}
       >

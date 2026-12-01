@@ -105,8 +105,7 @@ export default async function PostPage({ params }: PageProps<"/blogs/[slug]">) {
   const ph = photoFor(post.photo);
   const service = getService(post.service);
   const towns = post.towns.map((t) => getTown(t)).filter((t) => t !== undefined);
-  const related = relatedPosts({ service: post.service, town: post.towns[0], exclude: post.slug });
-  const others = related.length >= 3 ? related : [...related, ...POSTS.filter((p) => p.slug !== post.slug && !related.includes(p))].slice(0, 3);
+  const others = relatedPosts({ service: post.service, towns: post.towns, exclude: post.slug });
 
   return (
     <>

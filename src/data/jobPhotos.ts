@@ -258,12 +258,6 @@ export const JOB_PHOTOS: Record<string, Photo[]> = {
       "height": 510
     },
     {
-      "src": "/photos/jobs/water-damage-drying-equipment.webp",
-      "alt": "Room with drying fans set up after water damage",
-      "width": 680,
-      "height": 510
-    },
-    {
       "src": "/photos/jobs/basement-framing-walkway.webp",
       "alt": "Basement with new framing and tools along a walkway",
       "width": 382,
@@ -272,12 +266,6 @@ export const JOB_PHOTOS: Record<string, Photo[]> = {
     {
       "src": "/photos/jobs/basement-framing-before-drywall.webp",
       "alt": "Unfinished basement with new framing before drywall",
-      "width": 382,
-      "height": 510
-    },
-    {
-      "src": "/photos/jobs/closet-drying-fan-water-damage.webp",
-      "alt": "Closet with a drying fan after water damage",
       "width": 382,
       "height": 510
     },

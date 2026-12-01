@@ -114,7 +114,7 @@ export default async function TownPage({ params }: PageProps<"/service-areas/[to
             </section>
           )}
 
-          <RelatedPosts posts={relatedPosts({ town: slug })} heading={`Guides for ${town.name} homeowners`} />
+          <RelatedPosts posts={relatedPosts({ town: slug, limit: 10 })} heading={`Guides for ${town.name} homeowners`} />
 
           <section aria-labelledby="all-services">
             <h2 id="all-services" className="text-2xl font-bold text-brand-900">

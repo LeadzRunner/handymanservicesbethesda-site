@@ -69,7 +69,7 @@ export const POSTS: Post[] = [
       },
       {
         type: "callout",
-        text: "Your mailing address can mislead you. Much of North Potomac uses a Gaithersburg or Rockville address but is unincorporated, outside both cities, so the county issues the permit.",
+        text: "Your mailing address can mislead you. Much of North Potomac uses a Gaithersburg or Rockville address but is an unincorporated Census-designated place outside both cities, so the county issues the permit.",
       },
       { type: "h2", text: "What the county looks at" },
       {
@@ -138,7 +138,7 @@ export const POSTS: Post[] = [
       { type: "h2", text: "Montgomery Village" },
       {
         type: "p",
-        text: "Montgomery Village often uses Gaithersburg addresses but is unincorporated, so county rules apply. On top of that, the Montgomery Village Foundation requires an application for new or replacement fences, and even for re-staining. Fences there sit 1 to 6 inches inside the property line, and each community has its own style and color rules.",
+        text: "Montgomery Village often uses Gaithersburg addresses but is an unincorporated community, so county rules apply. On top of that, the Montgomery Village Foundation requires an application for new or replacement fences, and even for re-staining. Fences there sit 1 to 6 inches inside the property line, and each community has its own style and color rules.",
       },
       { type: "h2", text: "A quick checklist before you order materials" },
       {
@@ -189,7 +189,7 @@ export const POSTS: Post[] = [
       },
       {
         type: "p",
-        text: "Interior work, such as a kitchen or bathroom remodel, usually doesn't need design approval, though communities may have rules on work hours, dumpsters and deliveries.",
+        text: "Check whether your community reviews interior work too. Even when it doesn't, it may have rules on work hours, dumpsters and deliveries.",
       },
       { type: "h2", text: "How three local communities handle it" },
       {
@@ -242,7 +242,7 @@ export const POSTS: Post[] = [
         type: "p",
         text: "A wood deck needs cleaning and fresh stain when water stops beading on the surface, the color has gone gray, or the old finish is peeling. Stain protects sound wood from sun and moisture. It can't fix boards that are soft, split or loose; those need repairs first.",
       },
-      { type: "h2", text: "Why Maryland decks wear out faster" },
+      { type: "h2", text: "What Maryland weather does to a deck" },
       {
         type: "p",
         text: "Montgomery County rates its weathering conditions as severe, with repeated freezing and thawing every winter. Water that soaks into unprotected wood freezes and expands, which opens cracks and loosens fasteners over time. The county also rates termite risk as moderate to heavy, another reason to keep wood sealed and inspect it.",
@@ -312,7 +312,7 @@ export const POSTS: Post[] = [
     blocks: [
       {
         type: "p",
-        text: "Start with the posts: they usually decide whether a fence can be saved. If the posts are solid, a fence with broken boards, a sagging gate or one leaning section is usually worth repairing. If many posts are rotted at ground level, replacing the fence usually makes more sense than repairing it post by post.",
+        text: "Start with the posts. If the posts are solid, a fence with broken boards, a sagging gate or one leaning section is usually worth repairing. If many posts are rotted at ground level, replacing the fence usually makes more sense than repairing it post by post.",
       },
       { type: "h2", text: "Check the posts first" },
       {
@@ -389,7 +389,7 @@ export const POSTS: Post[] = [
           ["A pushpin goes in easily", "Drywall"],
           ["Long diagonal cracks from door and window corners", "Common in plaster"],
           ["Visible seams or nail pops in straight lines", "Drywall"],
-          ["The house was built before the 1950s", "Most likely plaster"],
+          ["The house was built before the 1950s", "Plaster is more likely"],
         ],
       },
       { type: "h2", text: "How each is repaired" },
@@ -409,7 +409,7 @@ export const POSTS: Post[] = [
         items: [
           "If a stain caused the damage, find and fix the leak first.",
           "Homes built before 1978 are more likely to have lead-based paint. EPA estimates that 69% of homes built from 1940 to 1959 and 24% of those built from 1960 to 1977 have it, so sanding and cutting old painted walls calls for lead-safe practices.",
-          "Interior wall repairs don't need historic review, even in a historic district.",
+          "In Montgomery County historic districts, Historic Area Work Permits cover exterior changes such as painting masonry or replacing window sashes.",
         ],
       },
     ],
@@ -535,7 +535,7 @@ export const POSTS: Post[] = [
       { type: "h2", text: "What older bathrooms here often need" },
       {
         type: "p",
-        text: "In 1950s-1970s homes, the tub area is where water damage shows up first: loose tile, soft drywall around the window, stains on the ceiling below. Whichever you choose, the walls behind it should be taken back to a solid, water-resistant base before new tile goes on.",
+        text: "In 1950s-1970s homes, the tub area is a common place for water damage: loose tile, soft drywall around the window, stains on the ceiling below. Whichever you choose, the walls behind it should be taken back to a solid, water-resistant base before new tile goes on.",
       },
     ],
     sources: [
@@ -549,7 +549,7 @@ export const POSTS: Post[] = [
       "Rot repair, scraping, caulking and priming: the prep that decides how long exterior paint lasts, plus HOA and historic-district rules to check.",
     h1: "What to fix before you paint the outside of your house",
     excerpt:
-      "Most of an exterior paint job is prep. Here's what has to happen before the first coat, and which approvals to get first.",
+      "What has to happen before the first coat of exterior paint, and which approvals to get first.",
     datePublished: "2026-12-01",
     photo: "french-doors-caulked-and-painted",
     service: "house-painting-services",
@@ -574,7 +574,7 @@ export const POSTS: Post[] = [
       { type: "h2", text: "Spring and fall in Maryland" },
       {
         type: "p",
-        text: "Cool shoulder seasons are where exterior paint jobs go wrong. Sherwin-Williams warns about warm days followed by cold nights, and dew that forms as soon as the sun sets and can damage paint that hasn't cured. Painting earlier in the day leaves time to dry before evening.",
+        text: "Spring and fall need extra care. Sherwin-Williams warns about warm days followed by cold nights, and dew that forms as soon as the sun sets and can damage paint that hasn't cured. Painting earlier in the day leaves time to dry before evening.",
       },
       { type: "h2", text: "Where to look for rot" },
       {
@@ -675,9 +675,10 @@ export const POSTS: Post[] = [
 ];
 
 // Posts related to a service and/or town: same service first, then shared towns.
-export function relatedPosts(opts: { service?: string; town?: string; exclude?: string; limit?: number }) {
+export function relatedPosts(opts: { service?: string; town?: string; towns?: string[]; exclude?: string; limit?: number }) {
   const { service, town, exclude, limit = 3 } = opts;
-  const score = (p: Post) => (service && p.service === service ? 2 : 0) + (town && p.towns.includes(town) ? 1 : 0);
+  const towns = opts.towns ?? (town ? [town] : []);
+  const score = (p: Post) => (service && p.service === service ? 2 : 0) + p.towns.filter((t) => towns.includes(t)).length;
   return POSTS.filter((p) => p.slug !== exclude && score(p) > 0)
     .sort((a, b) => score(b) - score(a))
     .slice(0, limit);

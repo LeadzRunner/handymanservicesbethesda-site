@@ -77,7 +77,7 @@ export const TOWN_SERVICES: TownService[] = [
       heading: "What older Bethesda kitchens have in common",
       paragraphs: [
         "In homes built before the 1950s, walls are often plaster rather than drywall. Taking out old cabinets often exposes patched or uneven walls that need repair before new cabinets can sit flat.",
-        "Post-war colonials from the 1950s to the 1970s often have closed-off kitchens with original cabinet boxes. Many owners keep the footprint and replace everything inside it.",
+        "In a kitchen from the 1950s to the 1970s, one choice comes first: keep the existing footprint and replace what's inside it, or change the layout.",
       ],
     },
     check: {
@@ -111,7 +111,7 @@ export const TOWN_SERVICES: TownService[] = [
     why: {
       heading: "Older Bethesda bathrooms, and what that means",
       paragraphs: [
-        "Original tile is often set in a thick mortar bed, and later owners sometimes tiled right over it. A lasting remodel takes the walls back to a solid base before new tile goes in.",
+        "In an older bathroom, old tile may have been covered over by later owners. A lasting remodel takes the walls back to a solid base before new tile goes in.",
         "Water stains on the ceiling below a bathroom are common in older homes. They should be traced and fixed before the ceiling is patched and painted.",
       ],
     },
@@ -249,11 +249,11 @@ export const TOWN_SERVICES: TownService[] = [
       "Bathroom remodeling for North Potomac's 1980s-90s homes: original builder baths updated with new tile, showers and vanities. Call for a quote.",
     h1: "Bathroom remodeling in North Potomac",
     intro:
-      "Most North Potomac homes went up between 1980 and 1999, so many bathrooms are still the original builder baths, often with fiberglass tub surrounds, cultured-marble vanity tops and builder-grade tile.",
+      "Most North Potomac homes went up between 1980 and 1999, so many bathrooms may still be the original builder baths.",
     why: {
       heading: "Updating a 1980s or 90s builder bathroom",
       paragraphs: [
-        "Builder bathrooms from this era are usually a good size, so most owners keep the layout and replace the finishes.",
+        "If the layout works, keeping it and replacing the finishes is one option; another is reworking the space, such as turning an unused tub into a shower.",
         "A primary bath with a large unused garden tub is a common candidate for a walk-in shower.",
       ],
     },
@@ -321,7 +321,7 @@ export const TOWN_SERVICES: TownService[] = [
       "Tile, hardwood and vinyl plank flooring for Rockville homes, from post-war Twinbrook to King Farm townhouses. Call for a quote.",
     h1: "Flooring in Rockville homes",
     intro:
-      "Rockville's homes range from post-war houses to recent planned communities, and floors show it. Post-war homes in Twinbrook often hide original hardwood under carpet, while newer homes in King Farm and Fallsgrove have builder floors now ready for replacement.",
+      "Rockville's homes range from post-war houses to recent planned communities, and floors show it. Post-war homes in Twinbrook may have original hardwood under carpet, while newer homes in King Farm and Fallsgrove have builder floors now ready for replacement.",
     why: {
       heading: "Two very different starting points",
       paragraphs: [
@@ -391,12 +391,12 @@ export const TOWN_SERVICES: TownService[] = [
       "House painting in Silver Spring, MD, including older homes and historic districts where painting masonry needs approval. Call for a quote.",
     h1: "House painting in Silver Spring",
     intro:
-      "Silver Spring's older homes carry many layers of paint, and some sit in historic districts with their own rules. A good paint job here starts with prep and with knowing what's allowed.",
+      "Silver Spring has the highest share of pre-1950 homes of the towns we serve, and some sit in historic districts with their own rules. A good paint job here starts with prep and with knowing what's allowed.",
     why: {
       heading: "Painting older and historic homes",
       paragraphs: [
         "In Montgomery County historic districts, such as Capitol View Park and National Park Seminary, repainting non-masonry surfaces counts as ordinary maintenance. Painting masonry, or removing paint from it, needs a Historic Area Work Permit.",
-        "On older exteriors, prep is most of the job: scraping loose paint, repairing rotted trim, caulking and priming bare wood.",
+        "On older exteriors, prep comes first: scraping loose paint, repairing rotted trim, caulking and priming bare wood.",
       ],
     },
     check: {
@@ -424,10 +424,10 @@ export const TOWN_SERVICES: TownService[] = [
     service: "tile-and-wood-floor-services",
     title: "Flooring in Wheaton, MD: Tile, Wood & Vinyl",
     description:
-      "Flooring for Wheaton's 1950s Cape Cods, ranches and split-levels: hardwood repair, vinyl plank and tile. Call for a quote.",
+      "Flooring for Wheaton's post-war homes, where the median house dates from 1960: hardwood repair, vinyl plank and tile. Call for a quote.",
     h1: "Flooring for Wheaton's 1950s homes",
     intro:
-      "Wheaton's median home was built in 1960, and post-war Cape Cods, ranches and split-levels are common. Many have original hardwood, some under decades of carpet, and split-levels add a stair run at every level change.",
+      "Wheaton's median home was built in 1960, and post-war houses here include Cape Cods, ranches and split-levels. Many have original hardwood, some under decades of carpet, and split-levels add a stair run at every level change.",
     why: {
       heading: "What 1950s floors usually need",
       paragraphs: [
@@ -458,7 +458,7 @@ export const TOWN_SERVICES: TownService[] = [
       "Bathroom remodeling for Wheaton's small post-war bathrooms: new tile, tub surrounds, vanities and water-damage repair. Call for a quote.",
     h1: "Bathroom remodeling in Wheaton",
     intro:
-      "Many of Wheaton's post-war homes are modest in size, and so are their bathrooms. Many have a single full bath with a tub, original wall tile and limited space, so every inch of the plan counts.",
+      "Many of Wheaton's post-war homes are modest in size, and so are their bathrooms. A small bathroom with a tub and older wall tile leaves little room to spare, so every inch of the plan counts.",
     why: {
       heading: "Making a small bathroom work",
       paragraphs: [
@@ -499,7 +499,7 @@ export const TOWN_SERVICES: TownService[] = [
       heading: "Three approval paths",
       paragraphs: [
         "According to the city's fence permit page, Gaithersburg requires a permit for all new fences, additions and changes. Fences generally top out at 6 feet, may be limited to 3 or 4 feet in front yards, and must follow your community's guidelines. Get HOA approval before applying.",
-        "Montgomery Village is unincorporated, so county rules apply, plus a Montgomery Village Foundation application for new or replacement fences and even re-staining. Fences there sit 1 to 6 inches inside the property line.",
+        "Montgomery Village is an unincorporated community, so county rules apply, plus a Montgomery Village Foundation application for new or replacement fences and even re-staining. Fences there sit 1 to 6 inches inside the property line.",
       ],
     },
     check: {
@@ -508,7 +508,7 @@ export const TOWN_SERVICES: TownService[] = [
         "City, Montgomery Village or another community: which applies to you?",
         "What height, style and color do your community's guidelines allow?",
         "Is it a front-yard fence, with a lower height limit?",
-        "Is your home in one of the city's two historic districts?",
+        "Is your home in one of the historic districts listed on the city's historic preservation page?",
       ],
     },
     rules: {
@@ -569,7 +569,7 @@ export const TOWN_SERVICES: TownService[] = [
       "Deck repair and replacement for Germantown townhouses and homes: village HOA approval, county permits and 30-inch footings. Call for a quote.",
     h1: "Deck repair and replacement in Germantown",
     intro:
-      "About four in ten Germantown homes are townhouses, most built in the 1980s and 1990s, and most of them have a rear deck that's now roughly 27 to 46 years old. Townhouse decks come with tight lot lines, neighbors on both sides and village HOA rules.",
+      "About four in ten Germantown homes are townhouses, most built in the 1980s and 1990s, and many have a rear deck. A deck built with the house is now roughly 27 to 46 years old. Townhouse decks come with tight lot lines, neighbors on both sides and village HOA rules.",
     why: {
       heading: "Townhouse decks are their own job",
       paragraphs: [
@@ -605,11 +605,11 @@ export const TOWN_SERVICES: TownService[] = [
       "Vinyl plank, tile and wood floors for Germantown townhouses and homes, including stairs and basements. Call for a quote.",
     h1: "Flooring for Germantown townhouses and homes",
     intro:
-      "Most Germantown homes were built between 1980 and 1999, and many townhouses still have their original carpet and builder tile. Three levels and two stair runs make a townhouse floor project different from a single-level home.",
+      "Most Germantown homes were built between 1980 and 1999, and many townhouses still have their original carpet and builder tile. A multi-level townhouse makes a floor project different from a single-level home.",
     why: {
       heading: "Flooring a three-level townhouse",
       paragraphs: [
-        "Many Germantown townhouses have three levels, a basement level, a main level and a bedroom level, connected by two flights of stairs. Replacing carpet usually means deciding how to handle the stairs: new treads, or a matching stair nose with the new floor.",
+        "A townhouse can have three levels, a basement level, a main level and a bedroom level, connected by stairs. Replacing carpet usually means deciding how to handle the stairs: new treads, or a matching stair nose with the new floor.",
         "Basement levels are partly below grade. Solid hardwood isn't recommended there; vinyl plank or engineered wood, installed with the maker's moisture test and underlayment, is the usual choice.",
       ],
     },
@@ -624,7 +624,10 @@ export const TOWN_SERVICES: TownService[] = [
     },
     rules: {
       heading: "HOA and condo notes",
-      items: ["Some townhouse communities and condo regimes require a sound-reducing underlayment. Check your association's rules before ordering flooring."],
+      items: [
+        "Some townhouse communities and condo regimes require a sound-reducing underlayment. Check your association's rules before ordering flooring.",
+        "Below grade, flooring maker Bruce says solid hardwood isn't recommended; engineered wood and vinyl plank are options.",
+      ],
       sources: [{ label: "Bruce: hardwood flooring FAQs", url: "https://www.bruce.com/en-us/support/hardwood-flooring-faqs.html" }],
     },
     options: { heading: "Common floor choices", items: FLOOR_OPTIONS },
@@ -640,7 +643,7 @@ export const TOWN_SERVICES: TownService[] = [
     intro:
       "Most Olney homes were built between 1980 and 1999, and 89% are owner-occupied. Many homes from that era were built with wood decks, now roughly 27 to 46 years old.",
     why: {
-      heading: "When an Olney deck needs more than stain",
+      heading: "When an older deck needs structural work",
       paragraphs: [
         "Stain protects sound wood. It can't fix boards that flex, railings that move, or a ledger that's pulling away from the house. Those are signs the deck needs structural work.",
         "Rebuilding is a chance to bring footings to the county's 30-inch frost depth and to change the layout or size.",
@@ -660,7 +663,7 @@ export const TOWN_SERVICES: TownService[] = [
       items: [
         "Olney is unincorporated: Montgomery County issues the permit, and every deck needs one",
         "HOA communities such as Lake Hallowell have their own review",
-        "Nearby Brookeville and Sandy Spring have historic districts with extra review",
+        "Montgomery Planning lists historic districts in nearby Brookeville and Sandy Spring, which have extra review",
       ],
       sources: [DPS_DECKS, HAWP],
     },
