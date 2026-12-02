@@ -7,6 +7,9 @@ import { Footer } from "@/components/Footer";
 import { StickyCallBar } from "@/components/StickyCallBar";
 import { JsonLd } from "@/components/JsonLd";
 import { siteGraph } from "@/data/schema";
+import Script from "next/script";
+
+const GTM_ID = "GTM-N9V587J5";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const montserrat = Montserrat({ subsets: ["latin"], variable: "--font-montserrat", display: "swap", weight: ["600", "700", "800"] });
@@ -43,6 +46,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Footer />
         <StickyCallBar />
         <JsonLd data={siteGraph()} />
+        {/* Google tag (GTM container) for Google Analytics. */}
+        <Script id="google-tag" src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} strategy="afterInteractive" />
+        <Script id="google-tag-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
+        </Script>
       </body>
     </html>
   );
